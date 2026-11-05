@@ -1,6 +1,7 @@
 ---
-{"dg-publish":true,"permalink":"/topic/healing-the-gospels/","created":"2026-10-28T18:36:08.607-07:00","updated":"2026-10-28T18:36:08.607-07:00"}
+{"dg-publish":true,"permalink":"/topic/healing-the-gospels/","created":"2026-11-02T19:58:51.598-08:00","updated":"2026-11-02T19:58:51.599-08:00"}
 ---
+
 
 
 # Healing — The Gospels
@@ -379,12 +380,18 @@ And He came to her and raised her up, taking _her by_ the hand, and the fever le
 </div></div>
 
 
-**Meditated on:** 
+**Meditated on:** 2026-10-31
 
 > [!meditate]- Meditation
-> **Prayer** — 
-> **Understanding** — 
-> **Meditate** — 
+> **Prayer** — Father, reveal to me what it means. I see that there is much wisdom in this healing example. Lord, give me revelation, in Jesus' name.
+>
+> **Understanding** — He basically has just the four at this time. Jesus called the four, then went to Capernaum, cast out the demon, and then went to the house of Simon and Andrew, with James and John. So they had just heard Him preach and saw Him doing things with authority. They came to a house and saw, oh, we have a need: my mother-in-law is sick, so can You help? Can You heal? So they asked Him to heal, and Jesus didn't deny them. They asked knowing that He could do it; they had faith in the things they had seen, and they believed, and Jesus healed.
+>
+> But how did He heal? He came to her, standing over her, touched her hand, rebuked the fever, and raised her up, taking her by the hand. The fever left. She got up and waited on Him, and served them.
+>
+> **Meditate** — What I see is this. He came into His new disciples' house, and they had faith because they had seen the works He had done, and they believed it, because they were following Him. They saw that there was a need and knew He could fulfill the need, so they asked for help. So He came to the bedside. He put His hand on her hand. He rebuked the fever. And then He took her hand and raised her up by her hand. And as she went up, she was healed. The fever left. There was an action of faith. And she started waiting on them.
+>
+> I can see how casual this interaction was, yet it was so powerful. The principle is that the one who asks needs to ask in sincerity, seeking and believing God, and the one who does the healing must take the action of faith, and have faith in God, and in the authority they carry in His name. This is the same healing as raising the other person up: the boy with the demon, Jairus's daughter, even Peter at the gate. It's the same. It's an action. It requires showing faith, in action.
 
 ---
 
@@ -392,7 +399,11 @@ And He came to her and raised her up, taking _her by_ the hand, and the fever le
 
 > Jesus reached out with His hand and touched him, saying, "I am willing; be cleansed." And immediately his leprosy was cleansed. — Matthew 8:3
 
-**Context.** Jesus has just come down from the mountain after the Sermon on the Mount (Matthew 8:1). Luke says the man was "covered with leprosy" (Luke 5:12). Under the Law a leper called out, "Unclean! Unclean!", lived alone, outside the camp (Leviticus 13:45–46), and whoever touched him became unclean. The leper does not doubt the power; he doubts the will: "Lord, if You are willing, You can make me clean" (Matthew 8:2). Jesus, "moved with compassion" (Mark 1:41), touches him before He speaks, and the uncleanness does not pass to Jesus; the cleanness passes to the leper. He sends him to the priest with the offering Moses commanded (Leviticus 14), "as a testimony to them" (Matthew 8:4). The man spreads the news everywhere, so that Jesus can no longer publicly enter a city (Mark 1:45), and He slips away to the wilderness to pray (Luke 5:16).
+**Context.** The night after Peter's mother-in-law is healed, the whole city crowds Peter's door. Before dawn Jesus slips away to pray (Mark 1:35). When the disciples find Him and tell Him everyone is looking for Him, He doesn't go back. He says, "Let's go somewhere else to the towns nearby, so that I may also preach there; for this is why I came" (Mark 1:38). So He travels through Galilee, preaching in the synagogues and casting out demons (Mark 1:39), and in one of those towns a leper comes to Him (Luke 5:12). Matthew places the same event right after the Sermon on the Mount (Matthew 8:1). He arranges his Gospel by theme: first Jesus teaches with authority, then the first thing He does with that authority is touch a leper.
+
+Luke says the man was covered with leprosy. Under the Law a leper had to tear his clothes, cry out "Unclean! Unclean!" and live alone outside the camp (Leviticus 13:45–46), and anyone who touched him became unclean. This man doesn't doubt that Jesus can heal him. He doubts that Jesus wants to: "Lord, if You are willing, You can make me clean" (Matthew 8:2). Moved with compassion (Mark 1:41), Jesus touches him as He says, "I am willing; be cleansed." The uncleanness doesn't pass to Jesus. The cleanness passes to the leper.
+
+Jesus sends him to the priest with the offering Moses commanded (Leviticus 14), "as a testimony to them" (Matthew 8:4), and tells him to say nothing. Instead the man spreads the news everywhere, until Jesus can no longer openly enter a town (Mark 1:45), and He withdraws to the wilderness to pray (Luke 5:16).
 
 **Witnesses:** Matthew 8:2–4 · Mark 1:40–45 · Luke 5:12–16
 
@@ -516,45 +527,9 @@ But he went out and began to proclaim it freely and to spread the news around, t
 
 
 
-
-### 17
-One day He was teaching, and there were _some_ Pharisees and teachers of the Law sitting _there_ who had come from every village of Galilee and Judea, and _from_ Jerusalem; and the power of the Lord was _present_ for Him to perform healing.  
-
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-### 18
-And _some_ men _were_ carrying a man on a stretcher who was paralyzed; and they were trying to bring him in and to set him down in front of Him.  
-
-### 19
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-But when they did not find any _way_ to bring him in because of the crowd, they went up on the roof and let him down through the tiles with his stretcher, into the middle _of the crowd_, in front of Jesus.  
-
-### 20
-And seeing their faith, He said, **"Friend, your sins are forgiven you."**  
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-
-### 21
-The scribes and the Pharisees began thinking of the implications, saying, "Who is this _man_ who speaks blasphemies? Who can forgive sins, except God alone?"  
+### 12
+While He was in one of the cities, behold, _there was_ a man covered with leprosy; and when he saw Jesus, he fell on his face and begged Him, saying, "Lord, if You are willing, You can make me clean." 
+ 
 
 
 </div></div>
@@ -564,21 +539,73 @@ The scribes and the Pharisees began thinking of the implications, saying, "Who i
 
 
 
-### 22
-But Jesus, aware of their thoughts, responded and said to them, **"Why are you thinking this way in your hearts?**  
+### 13
+And He reached out with His hand and touched him, saying, **"I am willing; be cleansed."** And immediately the leprosy left him. 
+ 
 
-### 23
-Which is easier, to say: 'Your sins are forgiven you,' or to say, 'Get up and walk'?  
 
 </div></div>
 
 
-**Meditated on:** 
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+### 14
+And He ordered him to tell no one, _saying_, **"But go and show yourself to the priest, and make an offering for your cleansing, just as Moses commanded, as a testimony to them."** 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+### 15
+But the news about Him was spreading _even_ farther, and large crowds were gathering to hear _Him_ and to be healed of their sicknesses. 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+### 16
+But _Jesus_ Himself would _often_ slip away to the wilderness and pray.A Man Lowered through a Roof
+ 
+ 
+
+
+</div></div>
+
+
+**Meditated on:** 2026-11-02
 
 > [!meditate]- Meditation
-> **Prayer** — 
-> **Understanding** — 
-> **Meditate** — 
+> **Prayer** — Father, teach us to have conduct like Yours: a yearning for You, to seek You daily, to love You even more than life itself, to seek You in all our ways, to be on our faces, in Jesus' mighty name. Show us the kingdom and its requirements, that we walk in it and show it to others. Give us understanding, that we shall preach it and teach it, that people may walk in it and be blessed. In Jesus' name. Amen.
+>
+> **Understanding** — It seems to me that there is a pattern to Jesus' conduct. He would pray. He would teach. He would demonstrate. And then He would withdraw and pray. Whenever He demonstrates, there are people who come to receive, and more people hear about Him. Or there is opposition because of the deed; it hardens the hearts of the people. Yet the ministry still grows, and even during that He withdraws so that He can continue praying. That's the big overall pattern.
+>
+> But let's think about this. He taught the Sermon on the Mount: teaching the requirements of the kingdom, calling people to the kingdom, speaking against the hypocrites and those who will not inherit the kingdom, teaching people the conduct and the way to seek the kingdom. And then He demonstrates the kingdom when people have faith and come. After all that teaching, the man came and asked, "Lord, if You are willing, You can make me clean." And He said, "I am willing; be cleansed." He answered by demonstration. It's not just by word, not an empty promise: God will fulfill, because He will always be willing. "Jesus Christ _is_ the same yesterday and today, and forever." (Hebrews 13:8)
+>
+> Yet He was talking about the requirements of God. To be in the kingdom is to listen to the rules of the King. "Not everyone who says to Me, 'Lord, Lord,' will enter the kingdom of heaven, but the one who does the will of My Father who is in heaven _will enter_." (Matthew 7:21) So the man tasted the fruit, yet Jesus warns him to do the will of the King: go to the priest and present the offering that Moses commanded, for that is also His word.
+>
+> Jesus was teaching about how to enter the kingdom of God and its requirements. And the leper is one who has been cast out, unclean, from the outside looking in. He came to Jesus and said, will You let me in? Can You heal me? Are You willing to? "Lord, if You are willing, You can make me clean." Wow, how powerful is that! And Jesus said, "I am willing." If you come, He is always willing. Though you were cast out, He is always willing.
+>
+> **When God says I will, it means it is My desire.** Jesus answers with the leper's own word, *thelō*, *I will*. It is the same word used for what God desires, in the Greek Old Testament and in the New: "I desire compassion, rather than sacrifice" (Matthew 9:13, quoting Hosea 6:6); "For I take no pleasure in the death of anyone who dies," declares the Lord God. "Therefore, repent and live!" (Ezekiel 18:32); He "wants all people to be saved" (1 Timothy 2:4). So when Jesus said "I am willing," He was not just giving permission. He was telling the leper His desire. And "the one who comes to Me I certainly will not cast out." (John 6:37)
+>
+> **Meditate** — Now we see that Jesus was speaking and teaching people with authority the way of the kingdom, the way to enter the kingdom. The requirement of the kingdom stands against any fakery, any counterfeit of the Pharisees. He showed them the way, the truth, that they shall walk and they shall do the will of the Father. They shall walk and they shall do the will of the Father. Those who endure shall have eternal life. And those who hear His word and act on it are wise, because if not, their house shall fall.
+>
+> And a man came and asked, "Lord, if You are willing, You can make me clean." Does he know that He is the Son of God? I think more so he heard the message of the kingdom and said, that's for me too. I can enter that kingdom too. And if I enter that kingdom, there shall be healing, for me. Personally, I don't know what that man heard, but he heard. And he knew that this Man and this message were for him: to be able to enter the kingdom again, to be healed again, if only he would act. And he did. He came and bowed down before Jesus: Lord, You can make me clean.
+>
+> So Jesus, with compassion, reached out His hand and touched him, saying, "I am willing; be cleansed." He was cleansed, and He forgave him in that moment. The sin was lifted. He was let go of his leprosy, and he is allowed to join. Yet there are rules within the house: he has to go and show himself to the priest, and offer for his cleansing what Moses commanded. Yet his excitement, or ignorance, or negligence caused him not to obey; instead of telling no one, he spread the news everywhere. And that caused Jesus' ministry to no longer be in the city. It still prospered, for the Lord works out all things for the good of the people of God. But think how many more people would have seen Jesus if He had been in the midst of the city. It wasn't so.
+>
+> I don't claim to know why that is. I don't claim to know how. But I know that it worked out for the better of the Christians. Maybe many more would have joined Him. Maybe many more would not have. Many of the faithful ones would have been in the city. I don't know personally. But it worked out for the better.
 
 ---
 
@@ -806,107 +833,107 @@ And hearing _this_, Jesus *said to them, **"_It is_ not those who are healthy wh
 
 
 
+### 18
+And _some_ men _were_ carrying a man on a stretcher who was paralyzed; and they were trying to bring him in and to set him down in front of Him. 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+### 19
+But when they did not find any _way_ to bring him in because of the crowd, they went up on the roof and let him down through the tiles with his stretcher, into the middle _of the crowd_, in front of Jesus. 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+### 20
+And seeing their faith, He said, **"Friend, your sins are forgiven you."** 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+### 21
+The scribes and the Pharisees began thinking of the implications, saying, "Who is this _man_ who speaks blasphemies? Who can forgive sins, except God alone?" 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+### 22
+But Jesus, aware of their thoughts, responded and said to them, **"Why are you thinking this way in your hearts?** 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+### 23
+Which is easier, to say: 'Your sins are forgiven you,' or to say, 'Get up and walk'? 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
+### 24
+But so that you may know that the Son of Man has authority on earth to forgive sins," He said to the man who was paralyzed, **"I say to you, get up, and pick up your stretcher, and go home."** 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
+
 ### 25
-And immediately he got up before them, and picked up what he had been lying on, and went home glorifying God.  
+And immediately he got up before them, and picked up what he had been lying on, and went home glorifying God. 
+ 
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
+
+
 
 ### 26
+And they were all struck with astonishment and _began_ glorifying God. They were also filled with fear, saying, "We have seen remarkable things today!"Call of Levi (Matthew)
+ 
+ 
 
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-And they were all struck with astonishment and _began_ glorifying God. They were also filled with fear, saying, "We have seen remarkable things today!"Call of Levi (Matthew)  
-
-### 27
-After that He went out and looked at a tax collector named Levi sitting in the tax office, and He said to him, **"Follow Me."**  
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-
-### 28
-And he left everything behind, and got up and _began_ following Him.  
-
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-### 29
-And Levi gave a big reception for Him in his house; and there was a large crowd of tax collectors and other _people_ who were reclining _at the table_ with them.  
-
-### 30
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-The Pharisees and their scribes _began_ grumbling to His disciples, saying, "Why do you eat and drink with the tax collectors and sinners?"  
-
-### 31
-And Jesus answered and said to them, **"_It is_ not those who are healthy who need a physician, but those who are sick.**  
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-
-### 32
-I have not come to call the righteous to repentance, but sinners."  
-
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-### 33
-And they said to Him, "The disciples of John often fast and offer prayers, the _disciples_ of the Pharisees also do the same, but Yours eat and drink."  
-
-### 34
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-And Jesus said to them, **"You cannot make the attendants of the groom fast while the groom is with them, can you?**  
-
-### 35
-But _the_ days will come; and when the groom is taken away from them, then they will fast in those days."  
-
-</div></div>
-
-
-<div class="transclusion internal-embed is-loaded"><div class="markdown-embed">
-
-
-
-
-### 36
-And He was also telling them a parable: **"No one tears a piece of cloth from a new garment and puts it on an old garment; otherwise he will both tear the new, and the patch from the new _garment_ will not match the old.**  
-
-### 37
 
 </div></div>
 
@@ -5611,9 +5638,9 @@ And He *summoned the twelve and began to send them out in pairs, and gave them a
 
 
 
-
-### 21
-The scribes and the Pharisees began thinking of the implications, saying, "Who is this _man_ who speaks blasphemies? Who can forgive sins, except God alone?"  
+### 15
+But the news about Him was spreading _even_ farther, and large crowds were gathering to hear _Him_ and to be healed of their sicknesses. 
+ 
 
 
 </div></div>
@@ -5625,9 +5652,9 @@ The scribes and the Pharisees began thinking of the implications, saying, "Who i
 
 
 
-
-### 24
-But so that you may know that the Son of Man has authority on earth to forgive sins," He said to the man who was paralyzed, **"I say to you, get up, and pick up your stretcher, and go home."**  
+### 17
+One day He was teaching, and there were _some_ Pharisees and teachers of the Law sitting _there_ who had come from every village of Galilee and Judea, and _from_ Jerusalem; and the power of the Lord was _present_ for Him to perform healing. 
+ 
 
 
 </div></div>
