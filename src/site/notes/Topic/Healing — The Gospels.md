@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/topic/healing-the-gospels/","created":"2026-11-02T19:58:51.598-08:00","updated":"2026-11-02T19:58:51.599-08:00"}
+{"dg-publish":true,"permalink":"/topic/healing-the-gospels/","created":"2026-11-29T18:46:35.964-08:00","updated":"2026-11-30T19:02:29.210-08:00"}
 ---
 
 
@@ -263,15 +263,15 @@ Immediately the news about Him spread everywhere into all the surrounding region
 > [!meditate]- Meditation
 > **Prayer** — Father, give us an understanding of Your word for us, and of the work that You have given us to do, and of Your words that You have commanded us to do. Let us meditate on it day and night. Let us have it written in our hearts. Let us walk it out, walk it out with fear and trembling, so that we are to others as if You are standing in front of them; that we carry Your glory, that we carry Your presence in all the things that we do; that even the demons shudder when they see us, that they don't even lift their eyes up, but they must speak out. They are not scoffing at the things we do, but they are afraid, because the presence of the Lord is with us. The nature of God is in us. Let it be ours. Let it be the joy in our hearts to carry out Your word, that we will do it boldly and with joy. In Jesus' name. Amen.
 >
-> **Understanding** — What they must have heard of in Capernaum was probably how Jesus spoke a word to that royal official and his son was healed in Capernaum. They were referring to it. But here is the interesting part: they still don't believe. That is why Jesus rebuked them: "No doubt you will quote this proverb to Me: 'Physician, heal yourself! All _the miracles that_ we heard were done in Capernaum, do here in Your hometown as well.'" (Luke 4:23). They didn't believe. They were challenging Him.
+> **Understanding** — Before Capernaum, Jesus was in His hometown, Nazareth. What they must have heard of was probably how Jesus spoke a word to that royal official, and his son was healed in Capernaum. They were referring to it. But here is the interesting part: they still don't believe. That is why Jesus rebuked them: "No doubt you will quote this proverb to Me: 'Physician, heal yourself! All _the miracles that_ we heard were done in Capernaum, do here in Your hometown as well.'" (Luke 4:23). They didn't believe. They were challenging Him.
 >
 > And the whole point of that healing in Capernaum is that the official took Him at His word. He believed the exact thing Jesus said, and he went on his way without even thinking twice, because he believed the word that He spoke. He had looked to Him, to His character, to who He is, to the authority He carries, and that His word has meaning. So he believed, and his son was healed. Yet these people, hearing of that testimony, don't believe, and they challenge Him.
 >
-> Then He goes on to say that in the days of Elijah there were many widows in Israel, and yet Elijah was sent to none of them, only to a widow at Zarephath in the land of Sidon, and she was provided for. And in the time of Elisha there were many with leprosy in Israel, and none of them was cleansed, only Naaman the Syrian (Luke 4:25–27). These outsiders had more faith than you who sit in the synagogue. You challenge God. You find a way to philosophize everything. You find a way to complicate everything God said. Yet there are these people who received the grace of God because they believed Him at His word. That is where the authority is.
+> Then Jesus goes on to say that in the days of Elijah there were many widows in Israel, and yet Elijah was sent to none of them, only to a widow at Zarephath in the land of Sidon, and she was provided for. And in the time of Elisha there were many with leprosy in Israel, and none of them was cleansed, only Naaman the Syrian (Luke 4:25–27). These outsiders had more faith than you who sit in the synagogue. You challenge God. You find a way to philosophize everything. You find a way to complicate everything God said. Yet there are these people who received the grace of God because they believed Him at His word. That is where the authority is.
 >
-> Then in Capernaum they were amazed at what He was teaching. We don't know specifically what He taught; it was probably something like this. But we know He was teaching, and He has this understanding of the character of God, and He speaks of things that weren't spoken of at the time, because they had no understanding of God. They had heard of this man. But now they hear Him, right here, the word He is speaking. Maybe they had even seen the miracles, how the word was used. That is when they said this man teaches with authority. It is not just the things He says; it is the understanding He has of the rights of those who are in the Lord, and also having the authority, and the power, the dunamis, that goes with it.
+> Then He came down to Capernaum, and there, in the synagogue, they were amazed at what He was teaching. We don't know specifically what He taught. But we know He was teaching, and He has this understanding of the character of God, and He speaks of things that weren't spoken of at the time, because they had no understanding of God. They had heard of this man. But now they hear Him, right here, the word He is speaking. Maybe they had even seen the miracles, how the Word was used. That is when they said this man teaches with authority. It is not just the things He says; it is the understanding He has of the rights of those who are in the Lord, and also having the authority, and the power, the dunamis, that goes with it.
 >
-> And when He walks in carrying that, the spirit is afraid. Did it speak out to sabotage Him, or was it trembling because the presence of God was there, the authority was there? I don't know. But Jesus rebuked him: "Be quiet and come out of him!" Those were short words, but they are words of authority, and as One commands, so the thing does. And it threw him down in the midst of the people without doing him any harm (Luke 4:35). That is amazing, because there might be deliverance that causes harm to the person. Why was this highlighted? I think that is why. And the people were amazed: "What is this message? For with authority and power He commands the unclean spirits, and they come out!" (Luke 4:36). And the news spread.
+> And when He walks into that synagogue carrying that, the spirit is afraid. Did it speak out to sabotage Him, or was it trembling because the presence of God was there, the authority was there? I don't know. But Jesus rebuked him: "Be quiet and come out of him!" Those were short words, but they are words of authority, and as One commands, so the thing does. And it threw him down in the midst of the people without doing him any harm (Luke 4:35). That is amazing, because there might be deliverance that causes harm to the person. Why was this highlighted? I think that is why. And the people were amazed: "What is this message? For with authority and power He commands the unclean spirits, and they come out!" (Luke 4:36). And the news spread.
 >
 > So is this healing? In a way it is. That spirit was wrecking that man. It had the power to overpower him, and it wasn't going to leave until the Lord came. His life became better for it. This is a part of the healing.
 >
@@ -938,12 +938,26 @@ And they were all struck with astonishment and _began_ glorifying God. They were
 </div></div>
 
 
-**Meditated on:** 
+**Meditated on:** 2026-11-04
 
 > [!meditate]- Meditation
-> **Prayer** — 
-> **Understanding** — 
-> **Meditate** — 
+> **Prayer** — Oh Father, let us not stand in the path of scoffers. Let us not walk in the counsel of the ungodly. Let us know who is doing the will of the Lord. Let us walk with the men of God. Let us stay in the path of righteousness. Let us carry Your name. In Jesus' name, amen.
+>
+> **Understanding** — Matthew 9:2–8 links the forgiveness of sin directly with healing. Jesus says, "so that you may know that the Son of Man has authority on earth to forgive sins." He refers to Himself as the Son of Man, just as Ezekiel was addressed by God: "Son of man, stand on your feet, and I will speak with you." (Ezekiel 2:1) It also points to Daniel's vision, where the Son of Man is given authority: "I kept looking in the night visions, And behold, with the clouds of heaven One like a son of man was coming, And He came up to the Ancient of Days And was presented before Him. And to Him was given dominion, Honor, and a kingdom, So that all the peoples, nations, and _populations of all_ languages Might serve Him." (Daniel 7:13–14) So the Son of Man is truly a man, like Ezekiel, and given dominion, like the One in Daniel. And it points to His authority to forgive sin, and the result of that is the man can get up, pick up his stretcher and go home: "Get up, pick up your stretcher and go home." (Matthew 9:6) That is a sign of authority again. He speaks, and one was healed.
+>
+> The other aspect is the faith that Jesus saw. In Mark, four men carried the paralyzed man to Him. They tried to bring him in regardless: even though they couldn't get through the front, they went through the roof, in the middle of the crowd, maybe looking foolish. "And when they were unable to get to Him because of the crowd, they removed the roof above Him; and after digging an opening, they let down the pallet on which the paralyzed man was lying." (Mark 2:4) Their faith is the action, the things they did. Not just saying it within their hearts, but doing it, because they fully believed. And He said, "Take courage, son; your sins are forgiven." (Matthew 9:2)
+>
+> Then what is the reaction? The scribes and Pharisees start to think among themselves about the implications: "Who is this _man_ who speaks blasphemies? Who can forgive sins, except God alone?" (Luke 5:21). Jesus knows their thoughts, that they think it in their hearts. And because they think it in their hearts, Jesus says, "so that you may know": may know that the authority of God is with Him. Is this emphasizing the fact that Jesus is God? I think this more so emphasizes the fact that Jesus is the Son of Man, who has authority. And later He gives that authority to us also.
+>
+> So in the same way, we have the authority to forgive sins, for those who seek to be reconciled to God, for it is His will to forgive. We do the work of reconciliation by preaching. Yet when they have acted, we can forgive the sin in place of the Lord, because it would be His will to forgive, His nature to forgive. And the ambassador has the authority to enact that nature. And as we do, they shall be released from their sin, released from their bond, of sickness and pain, and they shall be healed. So He said, "I say to you, get up, and pick up your stretcher, and go home." And as he went home, he was glorifying God (Luke 5:25). And the people were astonished, glorifying God, and they were filled with fear (Luke 5:26).
+>
+> **Meditate** — So, timeline-wise, Jesus comes after all these things: preaching to the many, going out and healing the leper. He is becoming more and more popular. Maybe He had just healed the demoniac, maybe not, but more and more popular. As He teaches, people start to come from many places. And you see the people coming from many places.
+>
+> Yet your heart becomes lightened, joyful, when you see four men who know and trust that You carry the healing, the authority of the kingdom. They rush and find many different avenues, and they push the door down until they get there. They persist, and they have the heart of faith; that's the important part. They persist, they knock the door down, they don't take no for an answer. And you see that, and it was time to give justice to them, and He forgave their sin.
+>
+> It's awesome, but the people do not yet understand, for they do not understand the things they cannot see. So the Pharisees reason: it was not enough, because how can a man forgive sin? Yet Jesus said the Son of Man has authority on earth to forgive sins. He can; we can; He gives that authority to us. So when we see that people are persisting in faith, and we are in that place, we can pronounce: your sins are forgiven. And here's the understanding: as your sin is forgiven, your sickness needs to leave as well. It cannot persist, for it ties together. So get up, and walk.
+>
+> And he walks, and he glorifies the King of Kings; he glorified God. Because he got up and walked, the people started to glorify God. They were amazed, and the fear of God was on them, for they had seen an amazing thing.
 
 ---
 
@@ -1127,12 +1141,36 @@ For just as the Father raises the dead and gives them life, so the Son also give
 </div></div>
 
 
-**Meditated on:** 
+**Meditated on:** 2026-11-05 (Understanding) · 2026-11-08 (Prayer, Understanding, Meditate)
 
 > [!meditate]- Meditation
-> **Prayer** — 
-> **Understanding** — 
-> **Meditate** — 
+> **Prayer** — Father, let us have an understanding of Your mighty hand. Let us see and have wisdom, and know what You are, what You want us to be, how we can be more like You. How do we receive the fullness of the kingdom and keep on running in it, that we do not stray? In Jesus' name, Amen.
+>
+> **Understanding** — It's very interesting that in the porticoes lay "a multitude of those who were sick, blind, limping, or paralyzed" (John 5:3), and this man who had been ill for thirty-eight years. Thirty-eight years is the time from Kadesh-barnea until all the generation of the men of war had perished (Deuteronomy 2:14). They were condemned by the word of God, but that was due to their own action, their unbelief. Jesus healed this man by a word too, redeeming him. And after taking him out, Jesus tells him, "do not sin anymore" (John 5:14).
+>
+> And He picked up from the work of His Father, because He says, "My Father is working until now, and I Myself am working" (John 5:17). In the past it was the work of condemnation, but the continuation is the redemption of the condemnation of man.
+>
+> The thirty-eight years from Kadesh were for those people to perish, but Jesus has come that those who are sick, blind, limping, and paralyzed shall be healed. The sin is washed, and as the sin is washed, as He carries your pain and sickness, you are healed also (Isaiah 53:4–5).
+>
+> Jesus said, "do not sin anymore, so that nothing worse happens to you" (John 5:14). It is a warning. We have an understanding that as you have been forgiven sin from the Lord, you are lifted from the curse of illness, death, limping, paralysis, all the illness and sickness. Continuing in sin is a way to not be under that covering anymore, to be out of the covering, and thus out of the workings and the protection of God.
+>
+> Jesus tells them He is working now because His Father has worked before, so He is continuing the work. And He is also calling Himself God, because He is doing the things of God: they sought to kill Him "because He not only was breaking the Sabbath, but also was calling God His own Father, making Himself equal with God" (John 5:18).
+>
+> Jesus told the man, "Get up, pick up your pallet and walk" (John 5:8), knowing the law that was established at the time, that a man is not to work on the Sabbath: "do not carry any load on the Sabbath day" (Jeremiah 17:21). So the Jews said to him, "It is a Sabbath, and it is not permissible for you to carry your pallet" (John 5:10). I think it is a declaration from Jesus that it is good on that day to glorify God. A man who had not walked, now able to carry his own pallet and walk, is glorifying God in his action. So yes, it is a challenge unto the people at the time, but it does not stray from the spirit of the law, which is to love God and love your fellow man.
+>
+> "You shall love the Lord your God with all your heart, and with all your soul, and with all your mind." This is the great and foremost commandment. The second is like it, "You shall love your neighbor as yourself." Upon these two commandments hang the whole Law and the Prophets. — Matthew 22:37–40
+>
+> "Is it lawful to do good on the Sabbath or to do harm, to save a life or to kill?" — Mark 3:4
+>
+> **Meditate** — So Jesus is entering by the Sheep Gate, where the sheep are coming in to be the sacrifice of the temple. And as He comes, there lie the sick and the blind, the limping and the paralyzed. Wow. And the man who's been there for thirty-eight years. He walks up knowing that, knowing how long he had been there, and that it is his time to be healed. So with compassion He says, "Get up, pick up your pallet and walk" (John 5:8), knowing that it would challenge the understanding of the spiritual leaders of the time, and that they would seek to accuse Him and seize Him. Knowing that they would not understand.
+>
+> Jesus must have known that he had been there for thirty-eight years, "knowing that he had already been in that condition for a long time" (John 5:6), or He had the impression that he needed healing. Nevertheless, He had compassion upon the man. By healing him, He is declaring that the curse of the fathers' generation is redeemed. This is a new generation, and the new generation is redeemed. The thirty-eight years of wandering in the wilderness, until the next generation should come, is over. This is a new generation that is ready to enter the promised land. He redeems that judgment.
+>
+> Yet Jesus finds the man and warns him, like He warns us, those who are no longer in condemnation: don't stay where you are. Don't stay in sin. You'll be better, so that nothing worse can happen to you. Stay under the cover of the Father. "Behold, you have become well; do not sin anymore, so that nothing worse happens to you" (John 5:14).
+>
+> And as people question Him, why have You done this? On what ground? What authority do You speak of? He says, "My Father is working until now, and I Myself am working" (John 5:17). I continue the works of the Father, as you can see. I'm continuing to heal and deliver, as you can see. I am the continuation of the Father, and I am God Himself. That trips them up. See [[Topic/My Father is working until now, and I Myself am working.\|My Father is working until now, and I Myself am working.]]
+>
+> But notice how He said, I Myself am working. And He said we will do His works, and even greater works than He did: "the one who believes in Me, the works that I do, he will do also; and greater works than these he will do; because I am going to the Father" (John 14:12). So what does that mean for us?
 
 ---
 
@@ -1140,7 +1178,7 @@ For just as the Father raises the dead and gives them life, so the Son also give
 
 > After looking around at them with anger, grieved at their hardness of heart, He said to the man, "Stretch out your hand." And he stretched it out, and his hand was restored. — Mark 3:5
 
-**Context.** Another Sabbath, another synagogue. Luke notes it was his right hand (Luke 6:6). The Pharisees are watching to see whether Jesus will heal, so they can accuse Him. He calls the man to come forward and asks them, "Is it lawful to do good on the Sabbath or to do harm, to save a life or to kill?" (Mark 3:4). They keep silent. In Matthew He adds that any of them would lift a sheep out of a pit on the Sabbath: "How much more valuable then is a person than a sheep!" (Matthew 12:12). Then He commands the man to stretch out the very thing that is withered, and as he obeys, it is restored. The Pharisees go out and conspire with the Herodians how to destroy Him (Mark 3:6).
+**Context.** Another Sabbath, another synagogue, soon after the Pharisees charged His disciples over the grainfields (Mark 2:23–28). Luke notes it was his right hand (Luke 6:6). The Pharisees "were watching Him closely to see if He would heal him on the Sabbath, so that they might accuse Him" (Mark 3:2). It is a trap, and "He knew what they were thinking" (Luke 6:8). He does not avoid it. He calls the man into the open, "Get up and come forward!" (Mark 3:3), and asks them, "Is it lawful to do good on the Sabbath or to do harm, to save a life or to kill?" (Mark 3:4). They keep silent. In Matthew He adds that any of them would lift a sheep out of a pit on the Sabbath: "How much more valuable then is a person than a sheep!" (Matthew 12:12). He looks around at them with anger, grieved at their hardness of heart (Mark 3:5). Then He commands the man to stretch out the very thing that is withered, and as he obeys, it is restored. The Pharisees go out and conspire with the Herodians how to destroy Him (Mark 3:6).
 
 **Witnesses:** Matthew 12:9–14 · Mark 3:1–6 · Luke 6:6–11
 
@@ -1369,12 +1407,28 @@ Judas _the son_ of James, and Judas Iscariot, who became a traitor.
 </div></div>
 
 
-**Meditated on:** 
+**Meditated on:** 2026-11-15 (Prayer, Understanding, Meditate)
 
 > [!meditate]- Meditation
-> **Prayer** — 
-> **Understanding** — 
-> **Meditate** — 
+> **Prayer** — Father, I pray that as I meditate, I understand Jesus more and more, that I can carry His heart, His will and His action in my daily life. In Jesus' name, Amen.
+>
+> **Understanding** — Just before this, in the grainfields, Jesus answered them from Scripture. David, when he was hungry, ate the consecrated bread at Nob, which only the priests could eat, and the priest gave it to him (1 Samuel 21:6; Mark 2:25–26). And the priests themselves work on the Sabbath. The people are not to kindle a fire in their dwellings (Exodus 35:3), yet the altar fire is kept burning (Leviticus 6:13). The people rest, yet the priests offer a double burnt offering (Numbers 28:9–10) and set out the bread of the Presence (Leviticus 24:8). "On the Sabbath the priests in the temple violate the Sabbath, and yet are innocent" (Matthew 12:5).
+>
+> So the priests themselves broke the rule of the Sabbath, but the nature of God is compassion more than sacrifice: "I desire compassion, rather than sacrifice" (Matthew 12:7). The Sabbath is set aside to serve God. That's the principle, not to do nothing as a rule. It is to do good. It is an opportunity to serve God and show His glory, and to serve people.
+>
+> And it is also to your benefit. It is a gift from God: "The Sabbath was made for man, and not man for the Sabbath" (Mark 2:27). The Sabbath is when you enter God's rest, as a token at the time, "a shadow of what is to come; but the substance belongs to Christ" (Colossians 2:17). You have rest from your enemies, rest from the hard labors, rest from the taskmaster, rest from your old oppressions: "remember that you were a slave in the land of Egypt" (Deuteronomy 5:15). But also, as you are one with God, you give that rest to other people by doing good on that day, to show the nature of God.
+>
+> The ultimate principle is that the Son of Man is Lord of the Sabbath (Matthew 12:8). Now you are in the house of God. And God is still working on the Sabbath, because the whole world is His house, His dominion; and Jesus works because His Father is working. We enter into His dominion, His house, and when we're there, we're at rest from our enemies. And what is the rule of His house? To love God and to love your neighbor. So to do good on that day satisfies this requirement of the Lord, the Law. For the Son of Man is Lord of the Sabbath; it is His dominion, and in Christ it is now ours also, "heirs of God and fellow heirs with Christ" (Romans 8:17). So as He works because His Father is working, we, sons through Christ and in Christ, can work and do good on that day also.
+>
+> So when they came to the synagogue to trap Him, Jesus didn't shy away from the situation at all. He knew they were trying to trap Him and charge Him, and He made a show of it. He challenged them. He didn't look around and say, okay, let us hide from these unbelieving people. No, He said, come up here the the man with the withered hand. He spoke, and the hand was healed. He was trying to show them: this is what happens. This is evidence that the Lord is with Me. I have the authority of God, and I heal. And this is the conduct of the Lord, doing good on the day of the Sabbath. He challenged them on those fronts, and afterward they were conspiring to kill Him. They did not pass.
+>
+> **Meditate** — As I meditate on this, I can see the cohesiveness of the situation. They were challenging Him about the law of fasting, and then challenging Him on the Sabbath. There are two tellings, one in Luke and one in the others, a little bit different, but the challenge is still on. It is about the law. And the answer is twofold: there is precedent in the Bible, and it is for doing good. Jesus came out of that telling them that the Sabbath is for doing good.
+>
+> Yet they continued to challenge Him on whether healing would be okay on the Sabbath, because they were trying to trap Him, and He sees that. So He called up the man with the withered hand. And this is when the grief starts to come in, and grief is an emotion that stays there. It's grieving. He asked a question and they refused to answer. Oh, He knows their heart. He knows that they would lift a sheep out of the pit (Matthew 12:11). Yet the anger comes because they don't understand the value of a human life. They forsake it for what? To reason with one another, to try to trap Jesus, to say that this man does not have the Spirit of God upon Him, to doubt Him, to discredit Him because He's not speaking what is pleasing to their ears. The anger is brought about for this reason.
+>
+> And to do good in that moment, and not just leave that man, He said, "Stretch out your hand" (Mark 3:5), and a miracle happened. Wow. What shall they say now? They hated Jesus without cause: "They hated Me for no reason" (John 15:25). And that's what Jesus taught: when you hate somebody without cause, that's a sin. That's unto murder (Matthew 5:21–22). The seed was sown and their ground was fertile for it. Indeed, they began to plot against Him.
+>
+> Oh, as I meditate on this, there were flashes of anger, yet there was sorrow throughout. And that's what Jesus must have felt.
 
 ---
 
@@ -1382,7 +1436,7 @@ Judas _the son_ of James, and Judas Iscariot, who became a traitor.
 
 > But the centurion replied, "Lord, I am not worthy for You to come under my roof, but just say the word, and my servant will be healed." — Matthew 8:8
 
-**Context.** Capernaum again. A Roman centurion, a Gentile, has a servant who is highly regarded by him, paralyzed, terribly tormented and about to die (Matthew 8:6; Luke 7:2). In Luke he sends elders of the Jews, who say he loves the nation and built them a synagogue, and then friends with his message. He is a man under authority and knows how authority works: a word sent is enough. Jesus is amazed: "Truly I say to you, I have not found such great faith with anyone in Israel" (Matthew 8:10), and says many will come from east and west into the kingdom. "Go; it shall be done for you as you have believed." The servant is healed at that very moment (Matthew 8:13).
+**Context.** Capernaum again. A Gentile centurion has a servant who is highly regarded by him, paralyzed, terribly tormented and about to die (Matthew 8:6; Luke 7:2). In Luke he sends elders of the Jews, who say he loves the nation and built them a synagogue, and then friends with his message. He is a man under authority and knows how authority works: a word sent is enough. Jesus is amazed: "Truly I say to you, I have not found such great faith with anyone in Israel" (Matthew 8:10), and says many will come from east and west into the kingdom. "Go; it shall be done for you as you have believed." The servant is healed at that very moment (Matthew 8:13).
 
 **Witnesses:** Matthew 8:5–13 · Luke 7:1–10
 
@@ -1621,12 +1675,28 @@ And the dead man sat up and began to speak. And _Jesus_ gave him _back_ to his m
 </div></div>
 
 
-**Meditated on:** 
+**Meditated on:** 2026-11-29 (Prayer, Understanding, Meditate)
+
+
 
 > [!meditate]- Meditation
-> **Prayer** — 
-> **Understanding** — 
-> **Meditate** — 
+> **Prayer** — Father, I pray that we have faith like the centurion, that we know that our words have integrity, that it is more than just words, and we keep it. Father, I repent for any time I've used idle words, that I have not lived up unto my words, that the nature of God has not gone through my word. Lord, help me to understand and help me to live this out. In Jesus' name, Amen.
+>
+> **Understanding** — The centurion is a Gentile. He is not yet Jewish, yet he learned from the Jews and he loved the Jews. He understood the culture, and he helped build the synagogue: *"for he loves our nation, and it was he who built us our synagogue"* (Luke 7:5). He must have known about the law of clean and unclean, that a Jew does not go into the house of a Gentile (Acts 10:28). That's why he doesn't find himself worthy to come to Jesus face to face: *"for that reason I did not even consider myself worthy to come to You; but just say the word, and my servant shall be healed"* (Luke 7:7).
+>
+> Yet what he had done gave him influence with the Jewish elders, and that allowed him to ask them to be his representatives, to speak with Jesus for him (Luke 7:3).
+>
+> This also explains why the two accounts are slightly different. Matthew says the centurion came to Jesus himself (Matthew 8:5); Luke says he sent the elders, and then his friends (Luke 7:3, 6). In Jewish tradition, a man's messenger stood for the man himself: *a man's agent is as himself* (Mishnah Berakhot 5:5). So yes, there are intermediary people, but he speaks to them and they speak to Jesus. When they speak, it is the centurion speaking.
+>
+> The thing that amazes Jesus about the man is his faith that Jesus' word has authority. And he himself is speaking through other men as himself. In the same way, Jesus' word has integrity: He can speak, and His word will do just the same as if He were there, as the centurion has done, sending people to talk to Jesus for him. *"Truly I say to you, I have not found such great faith with anyone in Israel"* (Matthew 8:10).
+>
+> And from this, Jesus says, *"many will come from east and west, and recline at the table with Abraham, Isaac, and Jacob in the kingdom of heaven; but the sons of the kingdom will be thrown out into the outer darkness; in that place there will be weeping and gnashing of teeth"* (Matthew 8:11–12). Jesus was amazed, saying that this kind of faith will bring you into the kingdom. This is the kind of faith required for the kingdom of God.
+>
+> **Meditate** — Jesus has just completed His teaching in the hearing of the people (Luke 7:1). He has just told them that the one who hears His words and acts on them is like a man who builds his house on the rock, and He has asked them, *"Now why do you call Me, 'Lord, Lord,' and do not do what I say?"* (Luke 6:46). Now He comes into Capernaum, and the Jewish elders come to Him. They tell Him about a man who loved the nation and built them their synagogue (Luke 7:5). He sees a man who has blessed Israel, and He knows what His Father said to Abraham: *"And I will bless those who bless you"* (Genesis 12:3). So He goes with them. Okay, that makes sense.
+>
+> On the way, the friends come. He hears the man through them, as if the man himself were standing there: Lord, don't trouble Yourself. I am not worthy for You to come under my roof. Just say the word. I understand how authority works. He sees a man who calls Him *"Lord"* (Luke 7:6) and means it, who takes His word as a command that shall be done. The very thing He had just been teaching, this man has done: he hears His word and acts on it. He is the man who built on the rock, and he is a Gentile. He understands rank, and he knows where he's standing with God. Jesus is amazed at him (Luke 7:9).
+>
+> He turns to the crowd following Him, the people who had just heard the sermon, and He sees further: many coming from east and west, people with this faith, the material for the kingdom, reclining with Abraham, Isaac and Jacob, while the sons of the kingdom will not (Matthew 8:11–12). Then He speaks the word: *"Go; it shall be done for you as you have believed"* (Matthew 8:13).
 
 ---
 
@@ -1724,12 +1794,34 @@ When the messengers of John had left, He began to speak to the crowds about John
 </div></div>
 
 
-**Meditated on:** 
+**Meditated on:** 2026-11-30 (Prayer, Understanding, Meditate)
 
 > [!meditate]- Meditation
-> **Prayer** — 
-> **Understanding** — 
-> **Meditate** — 
+> **Prayer** — Father, I pray that we have Your compassion, that it burns inside of us, that we can't help but do Your will, that we forego fear when we fix our eyes upon Your word and Your word only, for Your word said, go, deliver, heal, and raise the dead. For You have said so, I believe that we have the authority to do so. We choose to believe. Help our unbelief, O God. Help my unbelief. In Jesus' name, Amen.
+>
+> **Understanding** — Nain is only a few miles from Shunem, on the other side of the same hill, the Hill of Moreh. Shunem is where Elisha raised the Shunammite woman's son (2 Kings 4:8, 32–37). So this raising calls back to that one, and the people of Nain would have known that story as part of their own neighbourhood. The name Nain most likely means *pleasant, lovely*.
+>
+> There are two crowds. One is following Jesus: *"His disciples were going along with Him, accompanied by a large crowd"* (Luke 7:11). The other is there to show compassion to the dead: *"a sizeable crowd from the city was with her"* (Luke 7:12). That is the tradition of the Jews: the one who passed away would be mourned, and those who are mourning would be joined by others. The two crowds meet at the gate, one following the Life, the other following a dead man. And she is a widow who has lost her only son, so she has no one left.
+>
+> Then there is the difference between Jesus and Elijah. Elijah *"stretched himself out over the boy three times, and called to the LORD"* (1 Kings 17:21), and Elisha lay on the child, mouth on mouth, eyes on eyes, hands on hands (2 Kings 4:34). Jesus comes up and touches the coffin and speaks one word: *"Young man, I say to you, arise!"* (Luke 7:14). Touching the dead would make a man unclean (Numbers 19:11), but with Jesus the life flows the other way. Yet the ending is the same: Elijah *"gave him to his mother"* (1 Kings 17:23), and *"Jesus gave him back to his mother"* (Luke 7:15). The people understood right away: *"A great prophet has appeared among us!"* and, *"God has visited His people!"* (Luke 7:16).
+>
+> Right after this, John sends his disciples to ask, *"Are You the Coming One, or are we to look for another?"* (Luke 7:19), and Jesus answers, *"dead people are raised up"* (Luke 7:22). When people are raised from the dead, it is a sign that the Lord has visited and accomplished redemption for His people: *"Blessed be the Lord God of Israel, For He has visited us and accomplished redemption for His people"* (Luke 1:68). Jesus is the One they were looking forward to.
+>
+> And this glorifies God. The people *"began glorifying God"* (Luke 7:16). The fact that people are raised from the dead glorifies God. Yes, it does speak to the fact that Jesus is the One that was spoken about, the great prophet that is to come: *"The LORD your God will raise up for you a prophet like me from among you"* (Deuteronomy 18:15). But also, all these actions that we are commanded to do are to glorify God: *"Heal the sick, raise the dead, cleanse those with leprosy, cast out demons. Freely you received, freely give"* (Matthew 10:8), and *"they will lay hands on the sick, and they will recover"* (Mark 16:18). *"Your light must shine before people in such a way that they may see your good works, and glorify your Father who is in heaven"* (Matthew 5:16).
+>
+> The fear that gripped them all is holy fear, awe at being in the presence of God's power. It is not terror of being harmed; it comes with glorifying God in the same breath (Luke 7:16). The Greek is *phobos elaben pantas*, fear took hold of all, the same *phobos* as the fear of the Lord. The NASB even calls it awe: *"Everyone kept feeling a sense of awe; and many wonders and signs were taking place through the apostles"* (Acts 2:43). We see the same thing at the healing of the paralytic: *"And they were all struck with astonishment and began glorifying God. They were also filled with fear, saying, 'We have seen remarkable things today!'"* (Luke 5:26). They had just said God has visited His people, so fear gripped them.
+>
+> But the same fear can go two ways. At Nain it turns into glorifying God. When the Gerasenes saw the demoniac set free, *"all the people of the territory of the Gerasenes and the surrounding region asked Him to leave them, because they were overwhelmed by great fear"* (Luke 8:37). Both saw His power; one glorified God, the other asked Him to leave. Moses spoke of the right kind at Sinai: *"Do not be afraid; for God has come in order to test you, and in order that the fear of Him may remain with you, so that you will not sin"* (Exodus 20:20). It is the fear of the Lord that comes when God visits His people, the fear that keeps us close to Him and away from sin.
+>
+> **Meditate** — Soon after the centurion's friends, Jesus is walking, and a large crowd is behind Him (Luke 7:11), looking at Him as this great teacher, this great prophet. Then He sees another crowd of people approaching from the gate. They are mourning the dead, as per tradition, but they are mourning the dead: *"the only son of his mother, and she was a widow"* (Luke 7:12).
+>
+> He knows this area. Just over the hill is Shunem, where Elisha raised the Shunammite woman's son (2 Kings 4:32–37). As He comes and sees, He has meditated on it, and He knows it shall be done.
+>
+> So He is filled with compassion for them that weep, compassion for them that mourn. *"When the Lord saw her, He felt compassion for her and said to her, 'Do not go on weeping'"* (Luke 7:13). He wipes away their tears. He comes to the coffin and touches it, and the bearers stop. *"Young man, I say to you, arise!"* (Luke 7:14). And the dead man sits up and begins to speak, and Jesus gives him back to his mother (Luke 7:15). And it is done. Life is restored to the one who was dead.
+>
+> There must have been great compassion, great mercy that flowed out of Him. The widow who had no one else to take care of her is now taken care of. Those who were weeping now can have rest. And Jesus, a clean man, instead of being made unclean, has His life flow through to the man.
+>
+> Everybody is in awe, and the fear of God grips them. Oh, and they glorify God: *"God has visited His people!"* (Luke 7:16). How amazing is this? And because this glorified God, *"this report about Him spread throughout Judea and in all the surrounding region"* (Luke 7:17).
 
 ---
 
